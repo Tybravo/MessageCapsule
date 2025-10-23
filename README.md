@@ -18,21 +18,21 @@ Optional integration with Walrus decentralized storage to store extended message
 # 📁 Project Structure
 sui_message_capsule/
 ├── message_capsule/
-│   └── sources/
-│       └── message_capsule.move          # Move module for creating message capsules
+│   ├── sources/
+│   │   └── message_capsule.move        # Move module for creating message capsules
 │   └── tests/
-│       └── message_capsule_tests.move    # Move test module for testing move function and implementations message capsules
+│       └── message_capsule_tests.move  # Move test module for testing capsule logic
 │
 ├── typescript/
-│   └── capsuleRpc.ts                     # JSON-RPC script for create/read capsule via TypeScript SDK
+│   └── capsuleRpc.ts                   # JSON-RPC script for create/read capsule via Sui TypeScript SDK
 │
 ├── frontend/
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── CreateCapsule.tsx         # Form to send new capsules
-│   │   │   └── ViewCapsules.tsx          # List capsules by sender/recipient
-│   │   ├── suiClient.ts                  # Sui SDK client setup
-│   │   └── walrus.ts                     # Optional Walrus integration helper
+│   │   │   ├── CreateCapsule.tsx       # Form to send new capsules
+│   │   │   └── ViewCapsules.tsx        # List capsules by sender/recipient
+│   │   ├── suiClient.ts                # Sui SDK client setup
+│   │   └── walrus.ts                   # Optional Walrus integration helper
 │   └── package.json
 │
 └── README.md
