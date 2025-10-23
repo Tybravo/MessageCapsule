@@ -16,6 +16,7 @@ Optional integration with Walrus decentralized storage to store extended message
 
 
 # 📁 Project Structure
+```
 sui_message_capsule/
 ├── message_capsule/
 │   ├── sources/
@@ -36,7 +37,7 @@ sui_message_capsule/
 │   └── package.json
 │
 └── README.md
-
+```
 
 # ⚙️ Setup Instructions
 # 1️⃣ Prerequisites
