@@ -3,7 +3,6 @@
 		"@types/node": "^24.7.1"
 	},
 	"dependencies": {
-		"@mysten/sui": "^1.43.1",
-		"@mysten/sui.js": "^0.54.1"
+		"@mysten/sui": "^1.43.1"
 	}
 }
